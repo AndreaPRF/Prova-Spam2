@@ -1,4 +1,5 @@
 /* RESET BASE */
+/* RESET BASE */
 * {
   margin: 0;
   padding: 0;
@@ -7,7 +8,7 @@
 
 body {
   font-family: 'Arial', sans-serif;
-  background-color: #0f172a; /* sfondo scuro */
+  background: #0f172a;
   color: #e5e7eb;
   line-height: 1.5;
 }
@@ -16,24 +17,22 @@ body {
 header {
   text-align: center;
   padding: 30px 20px;
-  background-color: #020617;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  background-color: #0f172a; /* leggermente più chiaro */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
 }
 
-header h1.hero-title {
-  font-family: 'Montserrat', sans-serif;  /* font moderno */
-  font-size: 3.5rem;                       /* un po’ più piccolo */
-  color: #ffffff;                           /* lettere bianche */
-  font-weight: 700;
-  font-style: italic;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  display: inline-block;
-  background-color: #00f0ff;               /* neon background */
-  padding: 10px 20px;
-  border-radius: 5px;
+.hero-title {
   margin: 0;
-  text-align: center;
+  color: #ffffff;
+  font-size: 3rem;       /* più piccolo */
+  font-weight: 800;      /* mantiene il grassetto */
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 1.5px;
+  font-style: italic;    /* corsivo */
+  text-shadow:
+    0 0 12px rgba(56, 189, 248, 0.75),
+    0 0 24px rgba(56, 189, 248, 0.55),
+    0 6px 18px rgba(0, 180, 255, 0.6);
 }
 
 /* SHOP CONTAINER */
